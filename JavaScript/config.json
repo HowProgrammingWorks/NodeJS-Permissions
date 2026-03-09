@@ -1,0 +1,4 @@
+{
+  "apiUrl": "http://example.com",
+  "logFile": "./log/app.log"
+}
