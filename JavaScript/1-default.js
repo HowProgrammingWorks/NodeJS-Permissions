@@ -1,8 +1,7 @@
 'use strict';
 
 const permissionMode = !!(
-  process.permission &&
-  typeof process.permission.has === 'function'
+  process.permission && typeof process.permission.has === 'function'
 );
 
 if (!permissionMode) {

@@ -14,7 +14,8 @@ const hasPermission = (scope, reference) => {
 
 const main = async () => {
   console.log('fs.read:', hasPermission('fs.read'));
-  console.log('fs.read(config.json):', hasPermission('fs.read', './config.json'));
+  const readConfig = hasPermission('fs.read', './config.json');
+  console.log('fs.read(config.json):', readConfig);
   console.log('fs.write:', hasPermission('fs.write'));
   console.log('net:', hasPermission('net'));
   console.log('child:', hasPermission('child'));
