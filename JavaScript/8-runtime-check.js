@@ -23,7 +23,7 @@ const main = async () => {
 
   try {
     const raw = await fs.readFile('./config.json', 'utf8');
-    console.log('config read ok:', raw.slice(0, 50) + '...');
+    console.log('config read ok:', `${raw.slice(0, 50)}...`);
   } catch (err) {
     console.error(err.code || err.name, err.message);
     process.exitCode = 1;
